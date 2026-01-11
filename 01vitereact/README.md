@@ -12,10 +12,10 @@ Currently, two official plugins are available:
 
 # *npm install* *npm run dev*
 
-# *RULE* vite library only support/execute the file name with ".jsx" instead of ".js" 
+# *RULE* Vite handles both `.js` and `.jsx` files. JSX syntax simply needs a transform (this template uses `@vitejs/plugin-react` with Babel). Using `.jsx` for files that contain JSX is a convention, not a Vite restriction.
 
-# *RULE* function/tag/exporting_value i.e components should only be *Caputalized* in every React library
+# *RULE* a component name must be *Capitalized*. That is how JSX tells `<Card />` (your component) apart from `<div>` (an HTML tag). Ordinary functions and variables stay lowercase.
 
-# *RULE FOR VITE LIBRARY* jsx that it will only return/export 1 element , so for returning  multiple element will use "<>....</>" which called as fragmented element where we store every other multiple element that we want to return 
+# *RULE FOR JSX* a component returns a single root element, so wrap siblings in `<>...</>` — a fragment — instead of adding an extra `<div>`.
 
-# *RULE FOR BASIC REACT* in normal react if it returns html will use  ".jsx" extention & if only js code is returning will use ".js "
+# *CONVENTION* use `.jsx` when the file returns JSX and `.js` for plain JavaScript. A `.js` file may still contain JSX if your tooling is configured to compile it.
