@@ -20,14 +20,15 @@ function MyApp(){
 //     children: 'Click me to visit google '
 // }
 
-//Creating through React & get injected by babel (transpiler)
-const reactElement = React.createElement (
-    'a',// 1st expected parameter is tag
-    { href :'https://google.com', target: '_blank'}, // 2nd is object or attribute
-    'Click me to visit google ', // children 
-    <App/> // lastly Evaluated expression is expected where we inject variables
-)// (type , key reference, prop)
+// React.createElement demo: the same <a> written without JSX
+// const reactElement = React.createElement(
+//     'a',                                        // 1st parameter: tag
+//     { href: 'https://google.com', target: '_blank' }, // 2nd: props/attributes
+//     'Click me to visit google'                  // last: children
+// )
 
 createRoot(document.getElementById('root')).render(
-    reactElement
- )// React render only one function or methode *bad practice : dont use () n call , it will work but no need*
+    <StrictMode>
+        <MyApp />
+    </StrictMode>
+)
