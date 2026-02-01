@@ -91,6 +91,10 @@ It currently does not demonstrate:
 - Add basic tests using React Testing Library and Vitest.
 - Document each exercise with its own purpose and run instructions.
 
-## Status
+## Keyboard Shortcuts
 
-Learning repository — React fundamentals and frontend practice.
+### Vite Dev Server
+- `Ctrl+C` — Stop dev server
+- `r` + `Enter` — Restart server (in terminal)
+- `o` + `Enter` — Open in browser
+
